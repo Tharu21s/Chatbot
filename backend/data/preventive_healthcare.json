@@ -1,0 +1,47 @@
+{
+  "dengue": {
+    "hygiene": "Wash hands, clean surroundings, prevent mosquito breeding, use safe water",
+    "nutrition": "Balanced diet, enough fluids, iron & vitamins",
+    "lifestyle": "Sleep well, avoid self-medication, seek doctor if fever persists"
+  },
+  "malaria": {
+    "hygiene": "Sleep under insecticide-treated mosquito nets, avoid mosquito breeding near homes",
+    "nutrition": "Proper nutrition supports immunity, especially for children and pregnant women",
+    "lifestyle": "Travelers to malaria-prone areas should take preventive medicines (chemoprophylaxis) and consult health authorities"
+  },
+  "covid-19": {
+    "hygiene": "Wash hands with soap/alcohol rub, cover mouth & nose when coughing/sneezing, disinfect surfaces",
+    "nutrition": "Balanced diet to boost immunity; stay hydrated",
+    "lifestyle": "Avoid crowds, prefer outdoor/ventilated spaces, maintain distance, self-isolate when sick"
+  },
+  "diarrhoeal disease": {
+    "hygiene": "Wash hands with soap, safe water storage, improved sanitation, clean food preparation",
+    "nutrition": "Exclusive breastfeeding for 6 months, nutritious diet for children, zinc + vitamin A improve resistance",
+    "lifestyle": "Educate families about infection spread, safe drinking-water practices, avoid open defecation"
+  },
+  "typhoid": {
+    "hygiene": "Wash hands with soap after toilet use, safe drinking water, proper sanitation, food hygiene",
+    "nutrition": "Avoid raw/contaminated food, boil/filter water, balanced diet to maintain immunity",
+    "lifestyle": "Vaccination in endemic areas, educate families on hygiene, avoid food from unsafe street vendors"
+  },
+  "cholera": {
+    "hygiene": "Wash hands with soap after defecation & before eating, ensure safe food preparation & storage",
+    "nutrition": "Maintain hydration, zinc supplements improve immunity & recovery in children",
+    "lifestyle": "Oral cholera vaccines (OCV) in endemic areas, safe water & sanitation, early detection & response"
+  },
+  "hepatitis": {
+    "hygiene": "Safe food handling, clean water supply, handwashing with soap, avoid contaminated food/water.",
+    "nutrition": "Balanced diet, avoid alcohol and unnecessary medications (to reduce liver strain).",
+    "lifestyle": "Get vaccinated (HAV, HBV, HEV), avoid unprotected sex, don’t share needles, regular checkups for liver."
+  },
+  "measles": {
+    "hygiene": "Isolate infected individuals, cover coughs/sneezes, proper ventilation in crowded places.",
+    "nutrition": "Vitamin A supplementation for children, balanced diet to strengthen immunity.",
+    "lifestyle": "Ensure 2-dose vaccination (Measles/MMR), public awareness campaigns, avoid large gatherings during outbreaks."
+  },
+  "diabetes": {
+    "hygiene": "Proper foot care to avoid infections, regular eye & kidney check-ups, maintain dental hygiene.",
+    "nutrition": "Balanced diet (low sugar, high fiber, whole grains, lean proteins, healthy fats), limit alcohol & junk food.",
+    "lifestyle": "Regular physical activity, weight management, avoid smoking, stress reduction, periodic blood sugar testing."
+  }
+}

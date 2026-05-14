@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Outbreak Dashboard</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; background: #f4f4f4; }
+h2 { text-align: center; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+th { background: #28a745; color: white; }
+button { padding:10px 20px; background:#007bff; color:white; border:none; border-radius:5px; cursor:pointer; }
+</style>
+</head>
+<body>
+
+<h2>Outbreak Dashboard</h2>
+<div style="text-align:center; margin-bottom: 20px;">
+    <a href="index.html"><button>Submit New Patient Case</button></a>
+</div>
+
+<table id="dashboardTable">
+    <thead>
+        <tr>
+            <th>Disease</th>
+            <th>District</th>
+            <th>Case Count</th>
+            <th>Threshold</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# Node
+node_modules/
+build/
+
+# React
+dist/
+
+# Java
+target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Env
+.env
+
+backend/healthbot-aqai-cf2ef9029e8b.json

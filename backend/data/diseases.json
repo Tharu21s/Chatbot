@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Dengue",
+    "description": "A mosquito-borne viral infection caused by Aedes aegypti mosquitoes, leading to flu-like illness that can progress to severe dengue with bleeding and shock.",
+    "symptoms": "Fever, headache, pain behind eyes, muscle/joint pain, nausea, vomiting, rash, fatigue; severe cases: bleeding, low BP, shock",
+    "prevention": "Wear full-body clothes, use mosquito nets/screens, apply repellents, avoid stagnant water, clean surroundings"
+  },
+  {
+    "name": "Malaria",
+    "description": "A life-threatening disease caused by Plasmodium parasites transmitted through bites of infected Anopheles mosquitoes.",
+    "symptoms": "Fever, chills, headache (10–15 days after bite). Severe cases: anemia, respiratory distress, cerebral malaria, multi-organ failure",
+    "prevention": "Sleep under insecticide-treated nets, use repellents, indoor spraying, prevent stagnant water, prophylactic medicines for travelers"
+  },
+  {
+    "name": "Typhoid",
+    "description": "A serious bacterial infection caused by Salmonella typhi, spread through contaminated food or water, affecting multiple organs.",
+    "symptoms": "Prolonged cough, chest pain, weakness/fatigue, weight loss, fever, night sweats",
+    "prevention": "Early detection & screening, use masks, ventilation in crowded places, preventive treatment for high-risk groups (HIV+, malnourished, diabetics, tobacco users)"
+  },
+  {
+    "name": "COVID-19",
+    "description": "A viral respiratory disease caused by SARS-CoV-2, first identified in 2019, which spreads through respiratory droplets and contact.",
+    "symptoms": "Common: fever, cough, tiredness, loss of taste/smell. Less common: sore throat, headache, aches, diarrhoea, skin rash, red/irritated eyes. Severe: difficulty breathing, chest pain, confusion, loss of speech/mobility.",
+    "prevention": "Wear masks, wash hands, maintain 1m distance, prefer open/ventilated spaces, cover mouth when coughing, stay home if unwell, get vaccinated."
+  },
+  {
+    "name": "Diarrhoeal Disease",
+    "description": "A group of conditions causing frequent loose stools, often due to infections from contaminated food or water, leading to dehydration.",
+    "symptoms": "Passage of ≥3 loose/liquid stools per day; may include vomiting, dehydration, weakness. Severe cases: bloody stool (dysentery), persistent diarrhoea, shock.",
+    "prevention": "Safe drinking water, improved sanitation, handwashing with soap, good food hygiene, exclusive breastfeeding (0–6 months), rotavirus vaccination."
+  },
+  {
+    "name": "Typhoid Fever",
+    "description": "A prolonged febrile illness caused by Salmonella typhi or paratyphi, spreading via contaminated food and water.",
+    "symptoms": "Prolonged high fever, fatigue, headache, nausea, abdominal pain, constipation/diarrhea, rash. Severe cases → complications or death.",
+    "prevention": "Safe water, good sanitation, hygiene among food handlers, vaccination."
+  },
+  {
+    "name": "Cholera",
+    "description": "An acute diarrhoeal infection caused by ingestion of Vibrio cholerae bacteria through contaminated food or water.",
+    "symptoms": "Severe watery diarrhoea, dehydration, vomiting, rapid loss of body fluids",
+    "prevention": "Safe water, sanitation, handwashing, safe food handling, oral cholera vaccination"
+  },
+  {
+    "name": "Hepatitis",
+    "description": "Inflammation of the liver, commonly caused by viral infections (A, B, C, D, E), alcohol, or toxins; some types lead to chronic disease.",
+    "symptoms": "Fever, fatigue, loss of appetite, nausea, diarrhoea, abdominal pain, dark urine, jaundice (yellow skin/eyes). Chronic infection (HBV, HCV, HDV) can lead to cirrhosis and liver cancer.",
+    "prevention": "Hepatitis A & E vaccines, Hepatitis B vaccine (protects B & D), safe food/water, safe sex, avoid sharing needles."
+  },
+  {
+    "name": "Measles",
+    "description": "A highly contagious viral disease spread by coughing and sneezing, often causing severe complications in children.",
+    "symptoms": "High fever, runny nose, bloodshot eyes, tiny white spots inside the mouth, rash starting on face/neck → spreading downward. Severe cases: blindness, encephalitis, severe diarrhoea, pneumonia.",
+    "prevention": "Routine vaccination with 2 doses (Measles/MMR/MRV), mass immunization campaigns, Vitamin A supplementation, good nutrition."
+  },
+  {
+    "name": "Diabetes",
+    "description": "A chronic metabolic disease where the body cannot properly regulate blood sugar levels, either due to lack of insulin (Type 1) or resistance (Type 2).",
+    "symptoms": "Type 1: frequent urination, thirst, constant hunger, weight loss, vision changes, fatigue (sudden onset). Type 2: similar symptoms but often milder, diagnosed late after complications.",
+    "prevention": "Type 1: no prevention. Type 2: healthy lifestyle (exercise, balanced diet, no smoking), maintain healthy weight, early screening for risk groups."
+  }
+]

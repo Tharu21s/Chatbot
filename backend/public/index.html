@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Case Submission</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f4f4f4; }
+        form { background: #fff; padding: 20px; border-radius: 8px; max-width: 500px; margin: auto; }
+        input, select { width: 100%; padding: 8px; margin: 10px 0; border-radius: 4px; border: 1px solid #ccc; }
+        button { padding: 10px 20px; background: #28a745; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background: #218838; }
+        h2 { text-align: center; }
+    </style>
+</head>
+<body>
+
+<div style="text-align:center; margin-top: 20px;">
+    <a href="dashboard.html">
+        <button style="padding:8px 15px; background:#28a745; color:white; border:none; border-radius:5px; cursor:pointer;">
+            Back to Dashboard
+        </button>
+    </a>
+</div>
+
+<h2>Patient Case Submission Form</h2>
+
+<form id="caseForm">
+    <label for="patient_name">Patient Name (optional)</label>
+    <input type="text" id="patient_name" name="patient_name" placeholder="John Doe">
+
+    <label for="age">Age (optional)</label>
+    <input type="number" id="age" name="age" min="0" max="120">
+
+    <label for="gender">Gender</label>
+    <select id="gender" name="gender">
+        <option value="U">Unknown</option>
+        <option value="M">Male</option>
+        <option value="F">Female</option>
+    </select>
+
+    <label for="location">District / Location</label>
+    <input type="text" id="location" name="location" required placeholder="Coimbatore">
+
+    <label for="disease_name">Disease Name</label>
+    <select id="disease_name" name="disease_name" required>
+        <option value="Dengue">Dengue</option>
+        <option value="Malaria">Malaria</option>
+        <option value="Influenza">Influenza</option>
+        <option value="Cholera">Cholera</option>
+        <option value="COVID-19">COVID-19</option>
+    </select>
+
+    <label for="case_date">Date of Case</label>
+    <input type="date" id="case_date" name="case_date" required value="<?= new Date().toISOString().split('T')[0] ?>">
+
+    <button type="submit">Submit Case</button>
+</form>
+
+<script>
+document.getElementById('caseForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+
+    const data = {
+        patient_name: document.getElementById('patient_name').value,
+        age: document.getElementById('age').value,
+        gender: document.getElementById('gender').value,
+        location: document.getElementById('location').value,
+        disease_name: document.getElementById('disease_name').value,
+        case_date: document.getElementById('case_date').value
+    };
+
+    try {
+        const res = await fetch('/submit-case', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(data)
+        });
+
+        if (res.ok) {
+            alert('Patient case submitted successfully!');
+            document.getElementById('caseForm').reset();
+            window.location.href = '/';
+        } else {
+            const text = await res.text();
+            alert('Error: ' + text);
+        }
+    } catch (err) {
+        alert('Error submitting case: ' + err.message);
+    }
+});
+</script>
+
+</body>
+</html>

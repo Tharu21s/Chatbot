@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "patient_name": "tharun",
+    "age": "21",
+    "gender": "M",
+    "location": "coimbatore",
+    "disease_name": "Dengue",
+    "case_date": "2025-09-23",
+    "created_at": "2026-04-01T09:34:56.684Z",
+    "updated_at": "2026-04-01T09:34:56.686Z"
+  },
+  {
+    "id": 2,
+    "patient_name": "tharun",
+    "age": "21",
+    "gender": "M",
+    "location": "coimbatore",
+    "disease_name": "Dengue",
+    "case_date": "2025-09-23",
+    "created_at": "2026-04-01T09:34:59.334Z",
+    "updated_at": "2026-04-01T09:34:59.335Z"
+  },
+  {
+    "id": 3,
+    "patient_name": "tharun",
+    "age": "21",
+    "gender": "M",
+    "location": "coimbatore",
+    "disease_name": "Dengue",
+    "case_date": "2025-09-23",
+    "created_at": "2026-04-01T09:35:13.375Z",
+    "updated_at": "2026-04-01T09:35:13.376Z"
+  },
+  {
+    "id": 4,
+    "patient_name": "tharun",
+    "age": "21",
+    "gender": "M",
+    "location": "coimbatore",
+    "disease_name": "Dengue",
+    "case_date": "2025-09-23",
+    "created_at": "2026-04-01T09:35:13.870Z",
+    "updated_at": "2026-04-01T09:35:13.871Z"
+  },
+  {
+    "id": 5,
+    "patient_name": "thrtu",
+    "age": "21",
+    "gender": "M",
+    "location": "coimbatore",
+    "disease_name": "Dengue",
+    "case_date": "2026-04-01",
+    "created_at": "2026-04-01T09:35:32.566Z",
+    "updated_at": "2026-04-01T09:35:32.566Z"
+  }
+]
